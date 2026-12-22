@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmos Explorer | Beyond the Horizon</title>
+    <style>
+        :root {
+            --bg-dark: #0b0d17;
+            --bg-card: #15192b;
+            --accent: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 5%;
+            background: rgba(11, 13, 23, 0.9);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--accent);
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 5rem 5%;
+            background: radial-gradient(circle at top, #1e293b 0%, var(--bg-dark) 70%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: var(--accent);
+            color: #0b0d17;
+            font-weight: bold;
+            border-radius: 6px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Main Container */
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 5%;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        h2 {
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 0.75rem;
+        }
+
+        /* Grid Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Data Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: #1e293b;
+            color: var(--accent);
+        }
+
+        /* Form */
+        form {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            max-width: 500px;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.4rem;
+            font-size: 0.9rem;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 0.6rem;
+            border-radius: 4px;
+            border: 1px solid var(--border);
+            background: var(--bg-dark);
+            color: var(--text-main);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">COSMOS // 01</div>
+        <nav>
+            <a href="#missions">Missions</a>
+            <a href="#planets">Planets</a>
+            <a href="#join">Join Crew</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Explore the Deep Universe</h1>
+        <p>From low-Earth orbit satellites to interstellar probes, track humanity's journey across the stars.</p>
+        <a href="#missions" class="btn">View Active Missions</a>
+    </div>
+
+    <main>
+        <!-- Cards Section -->
+        <section id="missions">
+            <h2>Active Space Missions</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Artemis Program</h3>
+                    <p>Returning humans to the lunar surface and establishing a sustainable basecamp for future Mars expeditions.</p>
+                </article>
+                <article class="card">
+                    <h3>James Webb Telescope</h3>
+                    <p>Observing the earliest galaxies in infrared light and analyzing the atmospheres of distant exoplanets.</p>
+                </article>
+                <article class="card">
+                    <h3>Voyager 1 & 2</h3>
+                    <p>Operating in interstellar space beyond the heliopause, sending back data from over 20 billion kilometers away.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Table Section -->
+        <section id="planets">
+            <h2>Solar System Quick Reference</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Planet</th>
+                        <th>Type</th>
+                        <th>Distance from Sun</th>
+                        <th>Known Moons</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mercury</td>
+                        <td>Terrestrial</td>
+                        <td>57.9 million km</td>
+                        <td>0</td>
+                    </tr>
+                    <tr>
+                        <td>Mars</td>
+                        <td>Terrestrial</td>
+                        <td>227.9 million km</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Jupiter</td>
+                        <td>Gas Giant</td>
+                        <td>778.5 million km</td>
+                        <td>95</td>
+                    </tr>
+                    <tr>
+                        <td>Neptune</td>
+                        <td>Ice Giant</td>
+                        <td>4.5 billion km</td>
+                        <td>16</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Form Section -->
+        <section id="join">
+            <h2>Mission Updates</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Callsign / Name</label>
+                    <input type="text" id="name" name="name" placeholder="Commander Shepard" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Comms Email</label>
+                    <input type="email" id="email" name="email" placeholder="pilot@cosmos.org" required>
+                </div>
+                <div class="form-group">
+                    <label for="interest">Primary Sector</label>
+                    <select id="interest" name="interest">
+                        <option value="astrophysics">Astrophysics</option>
+                        <option value="propulsion">Rocket Propulsion</option>
+                        <option value="satellites">Orbital Satellites</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cosmos Explorer. Sample HTML5 &amp; CSS3 Template.</p>
+    </footer>
+
+</body>
+</html>
+
